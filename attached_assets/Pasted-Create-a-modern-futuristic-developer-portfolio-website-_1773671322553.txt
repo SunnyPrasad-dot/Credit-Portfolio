@@ -1,0 +1,353 @@
+Create a modern futuristic developer portfolio website for a frontend developer named **Sunny Prasad**.
+
+The portfolio should feel like interacting with a **high-tech control system** instead of a normal website. The central concept is a glowing circular sci-fi interface that acts as the main interaction element.
+
+The site must remain **professional, fast, and easy for recruiters to navigate**.
+
+---
+
+GLOBAL DESIGN STYLE
+
+Theme:
+Dark futuristic interface.
+
+Colors:
+Background: very dark black or dark grey (#0b0b0b)
+Primary accent: neon green (#00ff9c)
+Secondary accent: soft cyan glow
+Text: white or light grey
+
+Visual style:
+Futuristic HUD
+Minimal cyberpunk interface
+Clean UI
+Modern developer aesthetic
+
+Fonts:
+Use modern sans-serif fonts like Inter or Poppins.
+
+Animations must be smooth and subtle, not overwhelming.
+
+---
+
+TECH STACK
+
+Frontend Framework:
+React
+
+Styling:
+Tailwind CSS
+
+Animations:
+Framer Motion
+
+Architecture:
+Single Page Application with smooth section transitions.
+
+---
+
+BOOT SCREEN (INITIAL EXPERIENCE)
+
+When the user first opens the site, display a short futuristic loading interface.
+
+The screen should be black with glowing green terminal style text appearing sequentially.
+
+Example animation text:
+
+Initializing System...
+Loading Portfolio Modules...
+Connecting Interface...
+Access Granted
+
+After 2 seconds, the main interface fades in.
+
+The boot animation must not last longer than 2 seconds.
+
+---
+
+HERO SECTION (MAIN LANDING PAGE)
+
+Layout:
+
+Full screen section with dark futuristic background.
+
+Background elements:
+Subtle moving particles or grid lines to create a tech atmosphere.
+
+Top left corner:
+Display the name:
+
+Sunny Prasad
+
+Top right corner navigation menu:
+About
+Skills
+Projects
+Contact
+
+Center of screen:
+
+A large glowing **circular sci-fi interface device**.
+
+The device should look like a futuristic watch or control panel with multiple rotating rings.
+
+Design elements:
+Outer ring slowly rotating
+Inner ring glowing
+Center circular core
+
+Idle animation:
+Slow rotation with subtle glow pulse.
+
+---
+
+HERO TEXT
+
+Below the circular device display:
+
+Sunny Prasad
+Frontend Developer
+
+Short description:
+
+"I build modern and interactive web applications using React and JavaScript."
+
+Below the text show three buttons:
+
+View Projects
+Download Resume
+GitHub
+
+Buttons should have glowing hover animations.
+
+---
+
+CIRCULAR DEVICE INTERACTION
+
+The circular interface acts as a **secondary navigation system**.
+
+Idle State:
+Device slowly rotates with glowing green highlights.
+
+Hover State:
+Segments of the circle highlight with brighter neon glow.
+
+Click State:
+The device expands outward and reveals a **radial menu**.
+
+Radial Menu Options:
+
+About
+Skills
+Projects
+Experience
+Contact
+
+Each menu segment should glow when hovered.
+
+Clicking a segment triggers a section transition.
+
+---
+
+SECTION TRANSITION ANIMATION
+
+When a radial menu item is clicked:
+
+1. circular device rotates quickly
+2. center expands
+3. the selected section fades into view
+
+The transition should feel like the system loading a module.
+
+---
+
+FEATURED PROJECTS SECTION
+
+This is the most important section.
+
+Layout:
+
+Modern grid layout with 3 columns on desktop.
+
+Each project card contains:
+
+Project image
+Project title
+Short description
+Tech stack icons
+Buttons:
+Live Demo
+GitHub
+
+Hover interaction:
+
+Card slightly scales up
+Neon border appears
+Buttons slide into view
+
+Use dark cards with glowing edges.
+
+Only display 3–6 strong projects.
+
+---
+
+SKILLS SECTION
+
+Display skills using **circular progress rings**.
+
+Each skill appears as a glowing ring that fills when the section loads.
+
+Skills example:
+
+HTML
+CSS
+JavaScript
+React
+Node.js
+Git
+
+Animation:
+
+Each ring fills from 0 to its level.
+
+Use labels instead of percentages:
+
+Beginner
+Intermediate
+Advanced
+
+Layout:
+
+Skills arranged in a grid.
+
+---
+
+ABOUT SECTION
+
+Clean profile card layout.
+
+Left side:
+Profile picture
+
+Right side:
+Text description.
+
+Example description:
+
+"I'm Sunny Prasad, a frontend developer focused on building modern user interfaces and interactive web applications using React and JavaScript. I enjoy creating smooth animations, responsive layouts, and engaging digital experiences."
+
+Below text include:
+
+Resume download button
+GitHub link
+LinkedIn link
+
+---
+
+EXPERIENCE SECTION
+
+Display a vertical timeline.
+
+Timeline design:
+
+Vertical glowing line down the center.
+
+Nodes connected to the line represent events.
+
+Each node contains:
+
+Year
+Role or learning stage
+Short description
+Technologies used
+
+Nodes glow slightly when hovered.
+
+---
+
+CONTACT SECTION
+
+Clean futuristic contact panel.
+
+Layout:
+
+Two columns.
+
+Left side:
+Contact information
+
+Email
+GitHub
+LinkedIn
+
+Right side:
+Contact form
+
+Form fields:
+
+Name
+Email
+Message
+
+Submit button should glow when hovered.
+
+---
+
+BACKGROUND EFFECTS
+
+Use subtle animations such as:
+
+Floating particles
+Moving grid lines
+Soft glow pulses
+Cursor glow effect
+
+Avoid heavy 3D scenes.
+
+---
+
+RESPONSIVE DESIGN
+
+The portfolio must work on mobile devices.
+
+Mobile behavior:
+
+Circular device becomes smaller.
+
+Radial menu becomes a vertical slide menu.
+
+Project grid becomes a single column.
+
+Buttons must be large enough for touch interaction.
+
+---
+
+ACCESSIBILITY
+
+Add keyboard navigation support.
+
+Add ARIA labels.
+
+Ensure color contrast is readable.
+
+Focus states must be visible.
+
+---
+
+PERFORMANCE OPTIMIZATION
+
+Images should be compressed and use WebP format.
+
+Use lazy loading for project images.
+
+Animations should be GPU optimized.
+
+Avoid heavy JavaScript libraries.
+
+---
+
+FINAL EXPERIENCE
+
+The final portfolio should feel like activating a futuristic system.
+
+The circular device acts as the main interactive element while still maintaining a professional layout suitable for recruiters reviewing a developer portfolio.

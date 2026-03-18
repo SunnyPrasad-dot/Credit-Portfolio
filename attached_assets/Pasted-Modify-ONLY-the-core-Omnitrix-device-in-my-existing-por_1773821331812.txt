@@ -1,0 +1,250 @@
+Modify ONLY the **core Omnitrix device** in my existing portfolio. Do NOT touch sections, layout, or navigation. Focus entirely on making the core feel like a **real Omnitrix device (Ben 10 Omniverse style)** with strong energy behavior and mechanical interaction.
+
+This is NOT a UI element. Treat it as a **hardware simulation**.
+
+---
+
+CORE OBJECTIVE
+
+The center device must feel like:
+
+* a powered object
+* a controlled energy source
+* a physical interactive device
+
+User should feel:
+“I am activating a device”, not clicking a button.
+
+---
+
+1. CORE STRUCTURE (VISUAL DESIGN)
+
+Replace the current core completely.
+
+Create a layered Omnitrix structure:
+
+LAYER 1 — Outer Ring:
+
+* thick circular ring
+* subtle metallic/dark texture
+* soft green glow around edge
+
+LAYER 2 — Inner Ring:
+
+* thinner glowing ring
+* rotates independently
+
+LAYER 3 — Energy Core:
+
+* bright green circular center
+* soft gradient glow (inner strong, outer soft)
+
+LAYER 4 — Symbol:
+
+* Omnitrix symbol in center (green + black)
+* sharp, clean edges
+
+IMPORTANT:
+
+* no old UI elements should remain
+* no generic circle
+
+---
+
+2. ENERGY SYSTEM (MOST IMPORTANT PART)
+
+Before the core is activated, show **full-screen energy flow**.
+
+Behavior:
+
+* energy originates from center
+* flows upward to top edge
+* flows downward to bottom edge
+* occupies large vertical space (not small)
+
+Style:
+
+* fluid, plasma-like
+* smooth curves (not particles)
+* mix:
+  neon green + light green + white streaks
+
+Motion:
+
+* slow flowing base
+* small turbulence
+* organic movement
+
+This must feel like:
+“uncontrolled energy leaking from device”
+
+---
+
+3. HOVER ACTIVATION (ONLY ONCE)
+
+On first hover over core:
+
+Trigger energy absorption.
+
+STEP 1 (0–300ms):
+
+* energy starts bending toward center
+* flow direction changes
+
+STEP 2 (300–800ms):
+
+* energy forms circular vortex
+* rotates smoothly around core
+
+STEP 3 (800–1200ms):
+
+* vortex tightens
+* energy gets pulled inward
+
+IMPORTANT:
+
+* motion must be smooth and continuous
+* no sharp or linear movement
+
+---
+
+4. ENERGY COMPRESSION
+
+After vortex:
+
+STEP 4 (1200–1500ms):
+
+* all energy collapses into center
+* becomes small bright sphere
+
+STEP 5:
+
+* glow intensifies
+* quick flash (opacity spike)
+
+This creates:
+“energy being stored”
+
+---
+
+5. CORE FORMATION
+
+After energy compression:
+
+* Omnitrix core appears from center
+
+Animation:
+
+* scale: 0.8 → 1.1 → 1
+* opacity: 0 → 1
+* glow pulse
+
+Now device becomes stable.
+
+---
+
+6. IDLE DEVICE BEHAVIOR
+
+Once core is active:
+
+* inner ring rotates slowly
+* outer ring rotates very slowly (different direction)
+* core pulses (scale 1 → 1.05 → 1)
+
+IMPORTANT:
+
+* max 2–3 continuous animations
+* no heavy effects
+
+---
+
+7. INPUT FEEDBACK (DEVICE FEEL)
+
+When user interacts:
+
+Hover:
+
+* slight glow increase
+* subtle scale (1 → 1.03)
+
+Click:
+
+* press effect (scale 1 → 0.92)
+* small delay (80ms)
+* then release
+
+Must feel like pressing a real device.
+
+---
+
+8. MECHANICAL FEEL
+
+All motion must feel:
+
+* controlled
+* slightly resistant
+* not overly smooth
+
+Use:
+
+* ease-out curves
+* slight snap at end of motion
+
+Avoid:
+
+* linear animation
+* soft UI feel
+
+---
+
+9. FOCUS SYSTEM
+
+When core is active:
+
+* center must always feel dominant
+* background slightly dimmed
+* glow draws attention
+
+---
+
+10. FINAL EXPERIENCE
+
+The core must feel like:
+
+* a power source
+* a physical object
+* a responsive device
+
+NOT:
+
+* a button
+* a UI circle
+* a decorative animation
+
+---
+
+STRICT RULES
+
+* remove old core completely
+* no small flames
+* no particle-only effects
+* no generic circular UI
+* everything must originate from center
+
+---
+
+END RESULT
+
+User opens site →
+
+sees energy →
+
+energy reacts →
+
+gets absorbed →
+
+core forms →
+
+device becomes active
+
+This entire experience must feel like activating a real Omnitrix.

@@ -1,0 +1,197 @@
+Modify my existing portfolio project. Do NOT redesign or remove existing sections. Focus ONLY on building a cinematic Omnitrix-style core experience.
+
+This is NOT a normal UI. It must feel like a real Omnitrix activation sequence from Ben 10 Omniverse.
+
+---
+
+STAGE 1 — SYSTEM BOOT
+
+When user opens the portfolio:
+
+Show full black screen.
+
+Display text sequence:
+
+Initializing System...
+Loading Core...
+Power Sync...
+Access Granted
+
+Text should appear quickly (not slow typing).
+
+Total duration: 1.5 seconds.
+
+After this, screen fades to black again briefly.
+
+---
+
+STAGE 2 — CORE + ENERGY FLAMES (NO TEXT, NO NAME)
+
+Only show:
+
+* Black background
+* Omnitrix core in center (small size)
+* Green energy flames emerging from center (top and bottom)
+
+Flames must look like energy flowing outward but unstable.
+
+Animation:
+
+* flames move like liquid energy
+* slight distortion
+* glowing neon green
+* soft white energy lines mixed inside (like reference image)
+
+Core:
+
+* simple Omnitrix symbol
+* subtle glow pulse
+
+No other UI visible.
+
+Duration: stays until user interaction.
+
+---
+
+STAGE 3 — FIRST HOVER INTERACTION (ONLY ONCE)
+
+IMPORTANT:
+This animation happens ONLY ONCE per session.
+
+When user HOVERS on the core (NOT CLICK):
+
+Start transformation sequence:
+
+STEP 1 (0–300ms):
+
+* flames start rotating around the core
+* motion becomes circular (like vortex)
+
+STEP 2 (300–800ms):
+
+* flames wrap around core forming circular motion
+* energy starts getting absorbed into core
+* intensity increases
+
+STEP 3 (800–1200ms):
+
+* flames collapse inward into core
+* glow becomes very strong
+* small flash
+
+STEP 4 (1200–1500ms):
+
+* flames fully disappear
+* Omnitrix expands slightly (scale up)
+* border ring appears with glow
+
+STEP 5 (after completion):
+
+* Your name appears in large text
+* subtitle appears (Frontend Developer)
+
+Now UI becomes interactive.
+
+IMPORTANT:
+This hover animation must NOT repeat again.
+
+---
+
+STAGE 4 — FINAL CORE (IDLE STATE)
+
+Now the core should look like:
+
+* Clean Omnitrix symbol (like reference image 3)
+* Strong green glow
+* Circular border with subtle light
+* Slight pulse animation
+
+Background still dark grid or minimal particles.
+
+---
+
+STAGE 5 — CLICK → OPEN OMNITRIX MENU
+
+When user clicks the core:
+
+Animation:
+
+STEP 1 (0–200ms):
+
+* core pressed (scale down slightly)
+
+STEP 2 (200–500ms):
+
+* Omnitrix expands outward
+* circular ring opens
+
+STEP 3 (500–800ms):
+
+* menu segments appear in circular form
+
+Menu must look like:
+
+* segmented circular dial (like Omnitrix selection wheel)
+* not floating buttons
+* evenly spaced around circle
+
+Menu items:
+
+About
+Skills
+Projects
+Experience
+Contact
+
+---
+
+STAGE 6 — MENU MOTION
+
+Menu must feel mechanical:
+
+* slight rotation when opening
+* segments appear one-by-one (80ms delay)
+* glow when hovered
+
+---
+
+STAGE 7 — SELECT OPTION (TRANSFORMATION)
+
+When user clicks a menu option:
+
+DO NOT SCROLL.
+
+Perform transformation:
+
+1. selected segment highlights
+2. other segments fade
+3. circle rotates fast
+4. green flash
+5. UI expands from center
+6. selected section appears from center
+
+The section must feel like it comes OUT of the Omnitrix.
+
+---
+
+IMPORTANT RULES
+
+* Do NOT remove my existing sections
+* Do NOT simplify animations
+* Do NOT convert to normal website navigation
+* Everything must originate from center
+* This is a device, not a webpage
+
+---
+
+FINAL EXPERIENCE
+
+User should feel:
+
+* they activated a device
+* energy is being controlled
+* interface is transforming
+
+NOT browsing a website.
+
+---

@@ -1,0 +1,163 @@
+Modify my existing React portfolio project. Do NOT create a new project. Transform the current circular UI into a **Ben 10 Omnitrix (Omniverse style) interface system**.
+
+IMPORTANT:
+
+* Keep existing project structure and sections
+* Replace UI behavior, not content
+* Focus on interaction, transformation, and device feel
+* Do NOT simplify — make it feel like a real Omnitrix system
+
+---
+
+CORE TRANSFORMATION
+
+Convert the current circular UI into a **multi-layer Omnitrix dial system**:
+
+Structure:
+
+* Outer rotating ring (selector wheel)
+* Middle segmented ring (menu items)
+* Inner glowing energy core
+* Center activation button
+
+The device must feel mechanical and powerful, not just animated.
+
+---
+
+IDLE STATE
+
+* outer ring rotates slowly (not linear, slightly mechanical)
+* inner core pulses (scale 1 → 1.05 → 1)
+* subtle glow breathing effect
+
+---
+
+ACTIVATION
+
+On center click:
+
+* button presses (scale down)
+* outer ring locks
+* inner ring spins fast
+* glow intensifies
+* green flash effect
+
+Then open selector dial
+
+---
+
+SELECTOR SYSTEM (REPLACE RADIAL MENU)
+
+Remove current radial buttons.
+
+Create rotating dial:
+
+* menu items arranged in circular wheel
+* user can rotate (click or drag)
+* selected item is highlighted in center
+
+Menu:
+About
+Skills
+Projects
+Experience
+Contact
+
+Add smooth rotation with snap-to-item behavior.
+
+---
+
+TRANSFORMATION SYSTEM
+
+When user selects an item:
+
+DO NOT scroll.
+
+Perform transformation:
+
+1. lock selection
+2. dial spins fast
+3. green energy overlay
+4. current UI collapses inward
+5. new section builds from center outward
+
+Total duration: ~800ms
+
+---
+
+SECTION MODES
+
+Each section must feel like a different system mode:
+
+About:
+
+* scanning animation
+* text appears line-by-line
+
+Skills:
+
+* circular rotating rings
+* orbiting skill elements
+
+Projects:
+
+* floating holographic cards
+* slight depth and glow
+
+Experience:
+
+* vertical energy timeline
+* nodes activate sequentially
+
+Contact:
+
+* communication panel UI
+* terminal-like input feel
+
+---
+
+IN-MODE SWITCHING
+
+Add mini Omnitrix in top-right.
+
+Click:
+
+* opens small dial
+* allows switching sections directly
+
+Use faster transformation (500ms)
+
+---
+
+RETURN TO CORE
+
+Add button:
+"Return to Core"
+
+Animation:
+
+* section collapses
+* Omnitrix reforms in center
+
+---
+
+PERFORMANCE RULES
+
+* use transform + opacity only
+* avoid heavy blur
+* limit continuous animations (max 2)
+* optimize all transitions
+
+---
+
+FINAL RESULT
+
+The portfolio must feel like:
+
+* a wearable Omnitrix device
+* interactive system, not a website
+* powerful, mechanical, responsive
+* smooth but not over-animated
+
+Do not make it look simple or generic.
+Make it feel like a real Omnitrix interface.

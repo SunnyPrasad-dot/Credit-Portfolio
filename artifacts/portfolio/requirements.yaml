@@ -1,0 +1,24 @@
+packages:
+  "framer-motion": "For advanced sci-fi animations, radial menu expansion, and scroll reveals"
+  "lucide-react": "For UI icons across the portfolio"
+  "clsx": "For class name merging"
+  "tailwind-merge": "For class name merging"
+
+images:
+  - path: "artifacts/portfolio/public/images/profile.png"
+    description: "Futuristic cyberpunk style portrait of a professional developer, moody lighting, neon green accents, dark background, highly detailed"
+    aspect_ratio: "1:1"
+  - path: "artifacts/portfolio/public/images/project1.png"
+    description: "Abstract digital interface showing a modern task management dashboard, futuristic, glowing green data lines, dark theme"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/project2.png"
+    description: "Holographic weather dashboard visualization, atmospheric, digital rain, neon green and cyan, dark mode UI"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/project3.png"
+    description: "Futuristic e-commerce interface, digital grid, glowing product cards, high tech aesthetic, neon green accents"
+    aspect_ratio: "16:9"
+
+notes:
+  - Single page portfolio with custom smooth scrolling.
+  - Using framer-motion heavily for the sci-fi HUD experience.
+  - Since this is a static frontend portfolio, API hooks are skipped and form submissions are mocked.

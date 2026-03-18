@@ -1,0 +1,283 @@
+Modify my existing React portfolio project. Do NOT create a new project. Do NOT change the overall design theme (dark + neon green + futuristic grid). Improve and restructure the current code to implement a **controlled Omnitrix-style transformation system UI** with performance optimization.
+
+IMPORTANT RULES:
+
+* Keep existing layout, colors, typography, and sections
+* Refactor, do not rebuild
+* Do NOT add unnecessary animations
+* All animations must be purposeful and lightweight
+* Use transform + opacity (avoid heavy blur and filters)
+* Maintain fast loading performance
+
+---
+
+CORE GOAL
+
+Convert the current portfolio into a **Transformation-Based Navigation System**:
+
+Instead of:
+scroll + click navigation
+
+Implement:
+Core Device → Activation → Radial Menu → Transform into Section → Switch between sections
+
+---
+
+1. GLOBAL STATE MANAGEMENT
+
+Create a global state:
+
+mode = "core" | "about" | "skills" | "projects" | "experience" | "contact"
+
+Behavior:
+
+* "core" → only central device visible
+* other modes → show selected section as full screen
+
+Ensure:
+
+* Only ONE mode is rendered at a time
+* Do NOT keep all sections active in DOM
+
+---
+
+2. DISABLE SCROLL IN CORE MODE
+
+When mode = "core":
+
+* disable page scrolling completely
+* user must interact with center device
+
+When user enters a section:
+
+* enable scroll ONLY inside that section
+
+---
+
+3. MODIFY HERO SECTION (CORE MODE)
+
+Keep existing UI but update behavior:
+
+* Show only:
+
+  * name (Sunny Prasad)
+  * title (Frontend Developer)
+  * circular device
+
+Remove:
+
+* immediate scrolling behavior
+
+Add below device:
+"Click to Activate"
+
+---
+
+4. DEVICE ACTIVATION (CLICK ANIMATION)
+
+When user clicks center circle:
+
+Animation timeline (~700ms):
+
+* scale: 1 → 0.9 (press)
+* scale: 0.9 → 1.2 (expand)
+* glow increases
+* outer rings rotate (0 → 180deg)
+* radial menu appears (opacity 0 → 1)
+
+---
+
+5. RADIAL MENU (MODIFY EXISTING UI)
+
+Keep your current radial menu but improve:
+
+* items appear one-by-one with 80ms delay
+* reduce spacing (closer to circle)
+* hover:
+  scale 1 → 1.1
+  glow increase
+
+Menu items:
+About
+Skills
+Projects
+Experience
+Contact
+
+---
+
+6. TRANSFORMATION SYSTEM (MAIN FEATURE)
+
+When user clicks any menu item:
+
+DO NOT scroll.
+DO NOT jump.
+
+Instead perform transformation animation:
+
+Timeline (~900ms):
+
+1. selected button scales up slightly
+2. other menu items fade out
+3. circle rotates fast (360deg)
+4. screen darkens slightly
+5. green flash overlay (opacity 0 → 0.4 → 0)
+6. center expands (scale 1 → 3)
+7. current UI fades out
+8. selected section fades in
+
+After animation:
+mode = selected section
+
+---
+
+7. SECTION MODES (REUSE EXISTING SECTIONS)
+
+Do NOT redesign sections. Only change entry animations.
+
+Each section must appear as a "system module":
+
+Example naming (replace headings only visually):
+ABOUT → MODULE: IDENTITY
+SKILLS → MODULE: CAPABILITIES
+PROJECTS → MODULE: DEPLOYMENTS
+EXPERIENCE → MODULE: HISTORY
+CONTACT → MODULE: CONNECTION
+
+---
+
+8. SECTION ENTRY ANIMATIONS
+
+About:
+
+* fade + slight slide from right
+
+Skills:
+
+* skill rings animate from 0 → value
+* stagger 100ms
+
+Projects:
+
+* cards appear from bottom
+* stagger 100ms
+* scale 0.95 → 1
+
+Experience:
+
+* timeline grows from top to bottom
+
+Contact:
+
+* form fields fade in one by one
+
+---
+
+9. MINI DEVICE (ALIEN SWITCHING FEATURE)
+
+Add a small circular device in top-right corner when inside any section.
+
+Behavior:
+
+Click mini device:
+
+* expand small radial menu
+* show same options (About, Skills, etc.)
+
+Switching between sections:
+
+Animation (~700ms):
+
+* current section fades slightly
+* mini device rotates
+* small green flash
+* new section slides in
+
+DO NOT return to core for switching
+
+---
+
+10. RETURN TO CORE BUTTON
+
+In every section add button:
+
+"Return to Core"
+
+Behavior:
+
+* section fades out
+* UI collapses inward
+* central device reappears
+* mode = "core"
+
+---
+
+11. KEEP HEADER NAV (BUT MODIFY)
+
+Header links should:
+
+* trigger transformation (NOT scroll)
+
+Example:
+Click "Projects" in header → same animation as radial menu
+
+---
+
+12. PERFORMANCE OPTIMIZATION
+
+MANDATORY:
+
+* Remove heavy blur filters
+* Limit continuous animations (max 2 running)
+* Use transform and opacity only
+* Lazy load heavy sections (Projects)
+
+Example:
+React.lazy for Projects section
+
+* Use will-change: transform for animated elements
+* Optimize images (use WebP if possible)
+
+---
+
+13. MOBILE BEHAVIOR
+
+On mobile:
+
+* reduce animation duration by 30%
+* radial menu becomes vertical list
+* disable complex rotations
+* keep transformations simple (fade + slide)
+
+---
+
+14. CLEAN CODE STRUCTURE
+
+Refactor into components:
+
+CoreDevice
+RadialMenu
+SectionContainer
+MiniDevice
+Section (About, Skills, etc.)
+
+Use clear separation:
+
+* animation logic
+* UI components
+* state management
+
+---
+
+FINAL RESULT
+
+The portfolio should feel like:
+
+* a futuristic system interface
+* controlled transformation between sections
+* smooth but minimal animations
+* no unnecessary effects
+* fast and responsive
+
+Do NOT overdesign.
+Focus on clarity, performance, and intentional interaction.

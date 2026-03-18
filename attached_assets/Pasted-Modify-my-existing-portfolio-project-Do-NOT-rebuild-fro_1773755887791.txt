@@ -1,0 +1,276 @@
+Modify my existing portfolio project. Do NOT rebuild from scratch. Focus ONLY on improving the **CORE OMNITRIX DEVICE** and the **TRANSFORMATION SYSTEM** so it behaves like a real Ben 10 Omniverse Omnitrix.
+
+Do NOT simplify. Do NOT add unnecessary animations. Every animation must feel mechanical, intentional, and powerful.
+
+---
+
+CORE GOAL
+
+The central device must feel like a **real Omnitrix hardware interface**, not just a UI circle.
+
+User should feel:
+
+* they are operating a device
+* selecting a mode
+* transforming the system
+
+---
+
+1. CORE OMNITRIX STRUCTURE (VISUAL DESIGN)
+
+Upgrade the existing circle into a **multi-layer mechanical dial**.
+
+Layers (from outside to inside):
+
+1. Outer Ring:
+
+* thick circular ring
+* segmented (like selection slots)
+* slightly metallic look
+* rotates slowly in idle
+
+2. Selector Ring:
+
+* contains menu segments (About, Skills, Projects, etc.)
+* each segment is a defined slice (not floating buttons)
+* active segment is highlighted
+
+3. Inner Ring:
+
+* thinner glowing ring
+* rotates independently (different speed than outer ring)
+
+4. Core Reactor (Center):
+
+* circular glowing energy core
+* layered glow (inner bright + outer soft glow)
+* pulsing animation
+
+5. Center Button:
+
+* slightly raised look (like a physical button)
+* visible press feedback
+
+---
+
+2. IDLE STATE (DEVICE ALIVE, NOT STATIC)
+
+The device must feel powered and alive.
+
+Animations (keep minimal and controlled):
+
+* Outer Ring:
+  slow rotation (0 → 360 over 8–10 seconds, linear)
+
+* Inner Ring:
+  opposite direction rotation (slower or slightly offset)
+
+* Core Reactor:
+  pulse animation:
+  scale 1 → 1.05 → 1 (2s ease-in-out loop)
+
+* Glow:
+  subtle breathing glow (opacity shift)
+
+IMPORTANT:
+
+* Do NOT animate everything
+* Max 2–3 continuous animations only
+
+---
+
+3. ROTATION & SELECTION SYSTEM (CRITICAL)
+
+Replace static selection with **rotating selector dial**.
+
+Behavior:
+
+User can:
+
+* drag the dial (mouse or touch)
+* or click arrows (optional)
+
+Rotation:
+
+* dial rotates smoothly following drag
+* when released → SNAP to nearest segment
+
+Snap behavior:
+
+* smooth easing
+* must feel like mechanical lock
+
+Active segment:
+
+* always aligns at TOP CENTER position
+* slightly larger and brighter than others
+
+Non-active segments:
+
+* slightly dimmed
+* smaller scale
+
+---
+
+4. SELECTION LOCK (VERY IMPORTANT)
+
+When user clicks center button to confirm selection:
+
+Animation (~300ms):
+
+* selected segment scales up slightly (1 → 1.1)
+* all other segments fade/dim
+* outer ring stops rotating
+* inner ring speeds up slightly (energy build)
+
+This creates:
+“selection confirmed” feeling
+
+---
+
+5. ENERGY BUILD (PRE-TRANSFORMATION)
+
+Before transformation, build energy.
+
+Timeline (~400ms):
+
+0–150ms:
+
+* core glow intensity increases
+* inner ring rotation speed increases
+
+150–300ms:
+
+* subtle vibration effect (small scale oscillation 1 → 1.02 → 1)
+
+300–400ms:
+
+* brightness peak
+* screen slightly darkens around edges (focus center)
+
+---
+
+6. TRANSFORMATION ANIMATION (MAIN EXPERIENCE)
+
+This is the MOST IMPORTANT part.
+
+Total duration: ~700–900ms
+
+Sequence:
+
+STEP 1 — LOCK
+0–150ms
+
+* dial locks in place
+* selected segment highlighted strongly
+
+STEP 2 — SPIN
+150–350ms
+
+* outer + inner rings spin fast (0 → 360deg)
+* motion blur not required (keep clean)
+
+STEP 3 — ENERGY FLASH
+350–450ms
+
+* green overlay flash:
+  opacity 0 → 0.4 → 0
+* core expands slightly (scale 1 → 1.3 → 1)
+
+STEP 4 — COLLAPSE
+450–650ms
+
+* entire device collapses inward:
+  scale 1 → 0.6
+  opacity 1 → 0
+
+STEP 5 — BUILD NEW MODE
+650–900ms
+
+* selected section emerges from center:
+  scale 0.95 → 1
+  opacity 0 → 1
+
+IMPORTANT:
+
+* No page jump
+* No scroll
+* Everything originates from the center
+
+---
+
+7. VISUAL TRANSFORMATION FEEL
+
+The transformation must feel like:
+
+* energy conversion
+* mode switch
+* system reconfiguration
+
+NOT:
+
+* simple fade
+* simple slide
+
+Use:
+
+* scale + opacity
+* center-origin animations
+
+---
+
+8. RETURN TO CORE (REVERSE TRANSFORMATION)
+
+When user clicks "Return to Core":
+
+Timeline (~600ms):
+
+0–200ms:
+
+* current section fades slightly
+* scale 1 → 0.95
+
+200–400ms:
+
+* section collapses toward center
+* opacity 1 → 0
+
+400–600ms:
+
+* Omnitrix reforms:
+  scale 0.6 → 1
+  opacity 0 → 1
+* idle animation resumes
+
+---
+
+9. PERFORMANCE RULES (STRICT)
+
+* Use only transform and opacity
+* Avoid heavy blur or filters
+* Limit continuous animations
+* No unnecessary particles during transformation
+* Keep animation durations under 1s
+
+---
+
+10. FINAL EXPERIENCE
+
+User flow must feel like:
+
+* selecting a mode on a device
+* locking the selection
+* triggering a transformation
+* entering a new system state
+
+NOT like navigating a website.
+
+The Omnitrix must feel:
+
+* mechanical
+* responsive
+* powerful
+* controlled
+
+Do not make it soft or overly smooth.
+Make it feel like a real device interface.
